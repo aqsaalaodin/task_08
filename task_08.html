@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CodePath Academy: practical web development courses for beginners.">
+  <title>CodePath Academy | Training Courses</title>
+  <link rel="stylesheet" href="task_08.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#main">CodePath Academy</a>
+
+      <nav class="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#lesson">Sample lesson</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn header-cta" href="#pricing">Enroll now</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="badge">New batch in January</span>
+            <h1>Learn web development by building real pages</h1>
+            <p>Short, practical courses that take you from your first HTML tag to a responsive website you can show to employers.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#courses">Browse courses</a>
+              <a class="btn btn-outline" href="#lesson">Try a lesson</a>
+            </div>
+          </div>
+          <img class="hero-img" src= "C:\bloomrix\html\task_08\hero.svg" width="800" height="600" alt="A code editor window showing lines of code">
+        </div>
+
+        <ul class="stats">
+          <li><strong>4</strong> courses</li>
+          <li><strong>12</strong> weeks</li>
+          <li><strong>30</strong> learners per batch</li>
+          <li><strong>100%</strong> project based</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Course cards (CSS Grid) -->
+    <section class="section" id="courses">
+      <div class="container">
+        <h2>Our courses</h2>
+        <div class="card-grid">
+
+          <article class="card">
+            <img class="card-media" src="C:\bloomrix\html\task_08\course-html.svg" width="800" height="600" alt="HTML course illustration">
+            <div class="card-body">
+              <h3>HTML Foundations</h3>
+              <p>Headings, lists, links, images, tables and forms, written the semantic way.</p>
+              <ul class="card-meta"><li>3 weeks</li><li>Beginner</li></ul>
+              <a class="card-link" href="#lesson">View syllabus</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-media card-media-top" src="C:\bloomrix\html\task_08\course-css.svg"  width="800" height="600" alt="CSS course illustration">
+            <div class="card-body">
+              <h3>CSS Layout</h3>
+              <p>Box model, Flexbox, Grid and responsive design with media queries.</p>
+              <ul class="card-meta"><li>4 weeks</li><li>Beginner</li></ul>
+              <a class="card-link" href="#lesson">View syllabus</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-media" src="C:\bloomrix\html\task_08\course-git.svg"  width="800" height="600" alt="Git course illustration">
+            <div class="card-body">
+              <h3>Git and GitHub</h3>
+              <p>Track your work, create branches and open pull requests like a professional team.</p>
+              <ul class="card-meta"><li>2 weeks</li><li>Beginner</li></ul>
+              <a class="card-link" href="#lesson">View syllabus</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-media" src="C:\bloomrix\html\task_08\course-js.svg" width="800" height="600" alt="JavaScript course illustration">
+            <div class="card-body">
+              <h3>JavaScript Basics</h3>
+              <p>Variables, functions, events and the DOM, with small projects after every topic.</p>
+              <ul class="card-meta"><li>3 weeks</li><li>Intermediate</li></ul>
+              <a class="card-link" href="#lesson">View syllabus</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Lesson layout: main content + sidebar -->
+    <section class="section section-alt" id="lesson">
+      <div class="container">
+        <h2>Sample lesson: building a layout with Flexbox</h2>
+
+        <div class="lesson-layout">
+          <article class="lesson-content">
+
+            <section class="lesson-part" id="lesson-1">
+              <h3>1. Plan the structure</h3>
+              <p>Start with plain HTML. Decide which blocks sit in a row and which stack in a column before you write any CSS.</p>
+              <ol>
+                <li>Sketch the header, content and footer.</li>
+                <li>Mark the groups that need to line up.</li>
+                <li>Write semantic HTML for each group.</li>
+              </ol>
+            </section>
+
+            <section class="lesson-part" id="lesson-2">
+              <h3>2. Turn the group into a flex container</h3>
+              <p>One declaration on the parent is enough to place its children in a row. Use <code>gap</code> for the space between them.</p>
+              <pre class="code"><code>.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}</code></pre>
+            </section>
+
+            <section class="lesson-part" id="lesson-3">
+              <h3>3. Check it at different widths</h3>
+              <p>Open DevTools, switch on the device toolbar and drag the width from phone size to desktop size. Fix anything that overflows.</p>
+            </section>
+
+          </article>
+
+          <aside class="sidebar" aria-label="Lesson sidebar">
+            <div class="panel">
+              <h3>In this lesson</h3>
+              <ul class="outline">
+                <li><a href="#lesson-1">Plan the structure</a></li>
+                <li><a href="#lesson-2">Flex container</a></li>
+                <li><a href="#lesson-3">Check the widths</a></li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>Course facts</h3>
+              <dl class="facts">
+                <dt>Level</dt><dd>Beginner</dd>
+                <dt>Length</dt><dd>45 minutes</dd>
+                <dt>Format</dt><dd>Video + practice</dd>
+              </dl>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <h2>Choose your plan</h2>
+        <div class="pricing-grid">
+
+          <article class="plan">
+            <h3>Self-paced</h3>
+            <p class="plan-price">$49 <small>one time</small></p>
+            <ul>
+              <li>All video lessons</li>
+              <li>Practice exercises</li>
+              <li>Community forum</li>
+            </ul>
+            <a class="btn btn-outline" href="#contact">Choose Self-paced</a>
+          </article>
+
+          <article class="plan plan-featured">
+            <h3>Mentored</h3>
+            <p class="plan-price">$149 <small>per course</small></p>
+            <ul>
+              <li>Everything in Self-paced</li>
+              <li>Weekly live sessions</li>
+              <li>Code review from a mentor</li>
+            </ul>
+            <a class="btn" href="#contact">Choose Mentored</a>
+          </article>
+
+          <article class="plan">
+            <h3>Team</h3>
+            <p class="plan-price">$399 <small>for 5 learners</small></p>
+            <ul>
+              <li>Everything in Mentored</li>
+              <li>Progress reports</li>
+              <li>Private group sessions</li>
+            </ul>
+            <a class="btn btn-outline" href="#contact">Choose Team</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Enquiry form -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <h2>Ask us a question</h2>
+        <!-- POST keeps personal details out of the URL. action="#" because this page has no server. -->
+        <form class="form" action="#" method="post">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Ayesha Khan" autocomplete="name" minlength="2" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="course">Course</label>
+            <select id="course" name="course" required>
+              <option value="">Choose a course</option>
+              <option>HTML Foundations</option>
+              <option>CSS Layout</option>
+              <option>Git and GitHub</option>
+              <option>JavaScript Basics</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="intake">Next intake</label>
+            <input type="text" id="intake" name="intake" value="January 2027" readonly>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Send enquiry</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h2 class="footer-title">CodePath Academy</h2>
+          <p>Practical web development courses for people starting out.</p>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-title">Courses</h2>
+          <ul>
+            <li><a href="#courses">HTML Foundations</a></li>
+            <li><a href="#courses">CSS Layout</a></li>
+            <li><a href="#courses">Git and GitHub</a></li>
+            <li><a href="#courses">JavaScript Basics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-title">Learn</h2>
+          <ul>
+            <li><a href="#lesson">Sample lesson</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2 class="footer-title">Contact</h2>
+          <p>hello@codepath.example<br>Monday to Friday, 9am to 5pm</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 CodePath Academy</span>
+        <a href="#main">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
